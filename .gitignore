@@ -1,0 +1,28 @@
+# Dependencies
+**/node_modules/
+
+# Local secrets and environment files
+**/.env
+**/.env.*
+!**/.env.example
+
+# Generated build and test output
+**/dist/
+**/build/
+**/coverage/
+**/.gradle/
+**/.cxx/
+**/Pods/
+
+# Local machine settings
+**/local.properties
+**/.DS_Store
+**/*.keystore
+**/debug.keystore
+**/.xcode.env.local
+
+# Logs and editor files
+**/npm-debug.log*
+**/yarn-error.log*
+**/.idea/
+**/*.iml

@@ -1,0 +1,92 @@
+export const Colors = {
+  light: {
+    background: '#ffffff',
+    boxBackground: '#ebe9e9',
+    containerBackground: '#ebe3e3',
+    text: '#1A1A1A',
+    subText: '#7C7C7C',
+    headerBorder: '#EEEEEE',
+    statusBar: 'dark-content',
+    inputPlaceholder: '#ADB5BD',
+  },
+  sunset: {
+    background: '#FF5733', // Solid Orange
+    boxBackground: '#FF8D1A',
+    containerBackground: '#E64A19',
+    text: '#FFFFFF',
+    subText: '#FFCCBC',
+    headerBorder: '#D84315',
+    statusBar: 'light-content',
+    inputPlaceholder: '#FFAB91',
+  },
+  royal: {
+    background: '#2A2A72', // Solid Deep Blue
+    boxBackground: '#009FFD',
+    containerBackground: '#1B1B4B',
+    text: '#FFFFFF',
+    subText: '#A0A0FF',
+    headerBorder: '#1A1A3A',
+    statusBar: 'light-content',
+    inputPlaceholder: '#5A5A9A',
+  },
+  berry: {
+    background: '#C2185B', // Solid Pink/Berry
+    boxBackground: '#F06292',
+    containerBackground: '#880E4F',
+    text: '#FFFFFF',
+    subText: '#F48FB1',
+    headerBorder: '#AD1457',
+    statusBar: 'light-content',
+    inputPlaceholder: '#F06292',
+  },
+  forest: {
+    background: '#1B5E20', // Solid Dark Green
+    boxBackground: '#4CAF50',
+    containerBackground: '#0D3310',
+    text: '#E8F5E9',
+    subText: '#A5D6A7',
+    headerBorder: '#144617',
+    statusBar: 'light-content',
+    inputPlaceholder: '#66BB6A',
+  },
+  gold: {
+    background: '#FFD700', // Solid Gold
+    boxBackground: '#FFEA00',
+    containerBackground: '#FBC02D',
+    text: '#3E2723',
+    subText: '#5D4037',
+    headerBorder: '#F9A825',
+    statusBar: 'dark-content',
+    inputPlaceholder: '#8D6E63',
+  },
+  purple: {
+    background: '#6200EA', // Solid Deep Purple
+    boxBackground: '#7C4DFF',
+    containerBackground: '#4A00B0',
+    text: '#FFFFFF',
+    subText: '#B39DDB',
+    headerBorder: '#311B92',
+    statusBar: 'light-content',
+    inputPlaceholder: '#9575CD',
+  },
+  ruby: {
+    background: '#D50000', // Solid Red
+    boxBackground: '#FF1744',
+    containerBackground: '#9D0000',
+    text: '#FFFFFF',
+    subText: '#FF8A80',
+    headerBorder: '#B71C1C',
+    statusBar: 'light-content',
+    inputPlaceholder: '#EF5350',
+  },
+  midnight: {
+    background: '#000000', // Solid Black
+    boxBackground: '#333333',
+    containerBackground: '#1A1A1A',
+    text: '#FFFFFF',
+    subText: '#777777',
+    headerBorder: '#222222',
+    statusBar: 'light-content',
+    inputPlaceholder: '#555555',
+  },
+};

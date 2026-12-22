@@ -1,0 +1,12 @@
+<resources>
+    <style name="AppTheme" parent="Theme.AppCompat.Light.NoActionBar">
+        <!-- Forces the underlying Android window to be white -->
+        <item name="android:windowBackground">@android:color/white</item>
+        
+        <!-- Makes the status bar icons (clock/battery) dark so you can see them on white -->
+        <item name="android:windowLightStatusBar">true</item>
+        
+        <!-- Keeps the standard input styling -->
+        <item name="android:editTextBackground">@drawable/rn_edit_text_material</item>
+    </style>
+</resources>
